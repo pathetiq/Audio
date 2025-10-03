@@ -1,6 +1,10 @@
 # Audio output directory
 audio_results/
-
+.DS_Store
+.venv/
+__pycache__/
+.git
+.gitignore
 # Audio files
 *.mp3
 *.wav
