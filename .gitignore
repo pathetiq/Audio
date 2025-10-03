@@ -1,0 +1,7 @@
+# Audio output directory
+audio_results/
+
+# Audio files
+*.mp3
+*.wav
+
